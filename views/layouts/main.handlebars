@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{fileName}} — {{team.name}} — Visual Studio Code</title>
+  <title>NebriPop — Visual Studio Code</title>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
@@ -15,13 +15,13 @@
       <div class="dot min"></div>
       <div class="dot max"></div>
     </div>
-    <div id="window-title">{{fileName}} — {{team.name}} — Visual Studio Code</div>
+    <div id="window-title">NebriPop — Visual Studio Code</div>
     <div style="width: 40px;"></div>
   </div>
 
   <!-- Área de trabajo -->
   <div class="workbench">
-    
+
     <!-- Barra de actividades izquierda -->
     <div class="activitybar">
       <div class="activity-top">
@@ -37,110 +37,69 @@
       </div>
     </div>
 
-    <!-- Aside de ficheros y carpetas -->
+    <!-- Aside de ficheros y carpetas (HTML estático) -->
     <aside class="sidebar">
       <div class="sidebar-header">Explorador</div>
-      <div class="folder-title">▾ {{team.name}}</div>
-      
+      <div class="folder-title">▾ NebriPop</div>
+
       <ul class="file-list">
-        <!-- Los 4 archivos principales -->
-        <li>
-          <a href="/" class="file-item {{#if (eq activeFile 'home')}}active{{/if}}">
-            <span class="badge html">H</span> home.html
-          </a>
-        </li>
-        <li>
-          <a href="/quienes-somos" class="file-item {{#if (eq activeFile 'quienes-somos')}}active{{/if}}">
-            <span class="badge md">M↓</span> Quienes_Somos.js
-          </a>
-        </li>
-        <li>
-          <a href="/proyectos" class="file-item {{#if (eq activeFile 'proyectos')}}active{{/if}}">
-            <span class="badge js">{}</span> Proyectos.json
-          </a>
-        </li>
-        <li>
-          <a href="/contacto" class="file-item {{#if (eq activeFile 'contacto')}}active{{/if}}">
-            <span class="badge css">⚙</span> Contacto.css
-          </a>
-        </li>
+        <li><a href="/" class="file-item"><span class="badge html">H</span> home.html</a></li>
+        <li><a href="/quienes-somos" class="file-item"><span class="badge md">M↓</span> Quienes_Somos.js</a></li>
+        <li><a href="/proyectos" class="file-item"><span class="badge js">{}</span> Proyectos.json</a></li>
+        <li><a href="/contacto" class="file-item"><span class="badge css">⚙</span> Contacto.css</a></li>
 
         <li class="sidebar-divider"></li>
 
-        <!-- Las 4 carpetas desplegables mediante enlaces -->
-        {{#each members}}
-          <li class="folder-group">
-            {{#if (eq ../openFolder this.slug)}}
-              <a href="{{../currentPath}}?open=none" class="folder-sub-title">
-                <span>▾</span> 📁 {{this.folderName}}
-              </a>
-              <ul class="nested-list">
-                <li>
-                  <a href="/miembro/{{this.slug}}/quien-soy" 
-                     class="file-item indent-1 {{#if (eq ../activeFile (concat this.slug '-quien-soy'))}}active{{/if}}">
-                    <span class="badge md">M↓</span> quien-soy.md
-                  </a>
-                </li>
-                <li>
-                  <a href="/miembro/{{this.slug}}/curriculum" 
-                     class="file-item indent-1 {{#if (eq ../activeFile (concat this.slug '-curriculum'))}}active{{/if}}">
-                    <span class="badge html">PDF</span> curriculum.pdf
-                  </a>
-                </li>
-                <li>
-                  <a href="/miembro/{{this.slug}}/proyectos" 
-                     class="file-item indent-1 {{#if (eq ../activeFile (concat this.slug '-proyectos'))}}active{{/if}}">
-                    <span class="badge js">JS</span> proyectos.js
-                  </a>
-                </li>
-              </ul>
-            {{else}}
-              <!-- Si está cerrada, el enlace abre su carpeta (?open=slug) -->
-              <a href="{{../currentPath}}?open={{this.slug}}" class="folder-sub-title">
-                <span>▸</span> 📁 {{this.folderName}}
-              </a>
-            {{/if}}
-          </li>
-        {{/each}}
+        <li class="folder-group">
+          <div class="folder-sub-title"><span>▾</span> 📁 01-Moises-Pacheco</div>
+          <ul class="nested-list">
+            <li><a href="/miembro/Moises-Pacheco/quien-soy" class="file-item indent-1"><span class="badge md">M↓</span> bio_moises.md</a></li>
+            <li><a href="/miembro/Moises-Pacheco/curriculum" class="file-item indent-1"><span class="badge html">PDF</span> cv_moises.pdf</a></li>
+            <li><a href="/miembro/Moises-Pacheco/proyectos" class="file-item indent-1"><span class="badge js">JS</span> proyectos_moises.js</a></li>
+          </ul>
+        </li>
+
+        <li class="folder-group">
+          <div class="folder-sub-title"><span>▾</span> 📁 02-Aitor-Barros</div>
+          <ul class="nested-list">
+            <li><a href="/miembro/Aitor-Barros/quien-soy" class="file-item indent-1"><span class="badge md">M↓</span> bio_aitor.md</a></li>
+            <li><a href="/miembro/Aitor-Barros/curriculum" class="file-item indent-1"><span class="badge html">PDF</span> cv_aitor.pdf</a></li>
+            <li><a href="/miembro/Aitor-Barros/proyectos" class="file-item indent-1"><span class="badge js">JS</span> proyectos_aitor.js</a></li>
+          </ul>
+        </li>
+
+        <li class="folder-group">
+          <div class="folder-sub-title"><span>▾</span> 📁 03-Hugo-Valdegrama</div>
+          <ul class="nested-list">
+            <li><a href="/miembro/Hugo-Valdegrama/quien-soy" class="file-item indent-1"><span class="badge md">M↓</span> bio_hugo.md</a></li>
+            <li><a href="/miembro/Hugo-Valdegrama/curriculum" class="file-item indent-1"><span class="badge html">PDF</span> cv_hugo.pdf</a></li>
+            <li><a href="/miembro/Hugo-Valdegrama/proyectos" class="file-item indent-1"><span class="badge js">JS</span> proyectos_hugo.js</a></li>
+          </ul>
+        </li>
+
+        <li class="folder-group">
+          <div class="folder-sub-title"><span>▾</span> 📁 04-Miguel-Bolonio</div>
+          <ul class="nested-list">
+            <li><a href="/miembro/Miguel-Bolonio/quien-soy" class="file-item indent-1"><span class="badge md">M↓</span> bio_miguel.md</a></li>
+            <li><a href="/miembro/Miguel-Bolonio/curriculum" class="file-item indent-1"><span class="badge html">PDF</span> cv_miguel.pdf</a></li>
+            <li><a href="/miembro/Miguel-Bolonio/proyectos" class="file-item indent-1"><span class="badge js">JS</span> proyectos_miguel.js</a></li>
+          </ul>
+        </li>
       </ul>
     </aside>
 
     <!-- Área derecha (Pestañas + Editor + Terminal) -->
     <div class="main-area">
-      
-      <!-- 4 Pestañas superiores fijas -->
-      <div class="tabs-bar">
-        <a href="/" class="tab {{#if (eq activeFile 'home')}}active{{/if}}">
-          <span class="badge html">H</span>
-          <span>home.html</span>
-        </a>
-        <a href="/quienes-somos" class="tab {{#if (eq activeFile 'quienes-somos')}}active{{/if}}">
-          <span class="badge md">M↓</span>
-          <span>Quienes_Somos.js</span>
-        </a>
-        <a href="/proyectos" class="tab {{#if (eq activeFile 'proyectos')}}active{{/if}}">
-          <span class="badge js">{}</span>
-          <span>Proyectos.json</span>
-        </a>
-        <a href="/contacto" class="tab {{#if (eq activeFile 'contacto')}}active{{/if}}">
-          <span class="badge css">⚙</span>
-          <span>Contacto.css</span>
-        </a>
 
-        <!-- Pestaña del miembro cuando se visita su archivo -->
-        {{#if member}}
-          <div class="tab active">
-            <span class="badge md">📄</span>
-            <span>{{member.folderName}}/{{fileName}}</span>
-            <a href="/" class="tab-close" title="Cerrar">✕</a>
-          </div>
-        {{/if}}
+      <div class="tabs-bar">
+        <a href="/" class="tab"><span class="badge html">H</span><span>home.html</span></a>
+        <a href="/quienes-somos" class="tab"><span class="badge md">M↓</span><span>Quienes_Somos.js</span></a>
+        <a href="/proyectos" class="tab"><span class="badge js">{}</span><span>Proyectos.json</span></a>
+        <a href="/contacto" class="tab"><span class="badge css">⚙</span><span>Contacto.css</span></a>
       </div>
 
-      <!-- Breadcrumbs -->
-      <div class="breadcrumbs">{{breadcrumb}}</div>
-      
-      <!-- Contenedor principal donde se inyecta cada vista Handlebars -->
+      <div class="breadcrumbs">NebriPop > Explorador</div>
+
       <div class="editor-container">
         <div class="line-numbers">
           1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br>15<br>16<br>17<br>18<br>19<br>20<br>21<br>22<br>23<br>24<br>25
@@ -150,7 +109,6 @@
         </main>
       </div>
 
-      <!-- Panel inferior (Terminal visual) -->
       <div class="terminal-panel">
         <div class="terminal-header">
           <div class="terminal-tabs">
@@ -160,16 +118,15 @@
           </div>
         </div>
         <div class="terminal-body">
-          <div>VS Code Web Server — Navegación activa en <b>{{breadcrumb}}</b></div>
+          <div>VS Code Web Server — Navegación activa en <b>NebriPop</b></div>
           <div class="terminal-prompt">
-            <span style="color: #4ec9b0;">invitado@{{team.name}}</span>:<span style="color: #569cd6;">~/portfolio</span>$ _
+            <span style="color: #4ec9b0;">invitado@NebriPop</span>:<span style="color: #569cd6;">~/portfolio</span>$ _
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Barra de estado inferior -->
   <div class="statusbar">
     <div class="status-left">
       <div class="status-item">⎇ main*</div>
@@ -179,7 +136,7 @@
       <div class="status-item">Lín 1, Col 1</div>
       <div class="status-item">Espacios: 2</div>
       <div class="status-item">UTF-8</div>
-      <div class="status-item">{{language}}</div>
+      <div class="status-item">HTML</div>
     </div>
   </div>
 

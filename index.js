@@ -12,11 +12,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.engine('handlebars', engine({
   extname: '.handlebars',
   defaultLayout: 'main',
-  layoutsDir: path.join(__dirname, 'views/layouts'),
-  helpers: {
-    eq: (a, b) => a === b,
-    concat: (...args) => args.slice(0, -1).join('')
-  }
+  layoutsDir: path.join(__dirname, 'views/layouts')
 }));
 
 app.set('view engine', 'handlebars');
