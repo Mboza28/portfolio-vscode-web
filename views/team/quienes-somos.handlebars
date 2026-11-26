@@ -1,0 +1,16 @@
+<div class="code-document">
+  <h1 class="md-h1"># Quiénes Somos</h1>
+  <p class="md-text">{{team.description}}</p>
+  <div class="cards-grid" style="margin-top: 20px;">
+    {{#each members}}
+      <div class="vscode-card">
+        <h3>{{this.name}}</h3>
+        <p class="token-str">{{this.role}}</p>
+        <p class="md-text">{{this.bio}}</p>
+        <div class="card-links">
+          <a href="/miembro/{{this.slug}}/quien-soy" class="btn-vscode">Abrir carpeta</a>
+        </div>
+      </div>
+    {{/each}}
+  </div>
+</div>

@@ -1,0 +1,18 @@
+<div class="code-document">
+  <h1 class="md-h1">Contacto del Equipo</h1>
+  <p><span class="token-var">EMAIL</span> = <span class="token-str">"{{team.email}}"</span></p>
+  <p><span class="token-var">GITHUB</span> = <span class="token-str">"{{team.github}}"</span></p>
+  <br>
+  {{#if sent}}
+    <div class="alert-success">✓ Mensaje enviado correctamente.</div>
+  {{/if}}
+  <form action="/contacto" method="POST" class="vscode-form">
+    <label>Nombre:</label>
+    <input type="text" name="nombre" required>
+    <label>Email:</label>
+    <input type="email" name="email" required>
+    <label>Mensaje:</label>
+    <textarea name="mensaje" rows="4" required></textarea>
+    <button type="submit" class="btn-vscode">Enviar</button>
+  </form>
+</div>
