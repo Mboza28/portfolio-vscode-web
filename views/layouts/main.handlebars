@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NebriPop — Visual Studio Code</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+  <!-- Barra de título superior -->
+  <div class="titlebar">
+    <div class="window-controls">
+      <div class="dot close"></div>
+      <div class="dot min"></div>
+      <div class="dot max"></div>
+    </div>
+    <div id="window-title">NebriPop — Visual Studio Code</div>
+    <div style="width: 40px;"></div>
+  </div>
+
+  <!-- Área de trabajo -->
+  <div class="workbench">
+
+    <!-- Barra de actividades izquierda -->
+    <div class="activitybar">
+      <div class="activity-top">
+        <a href="/" class="activity-icon active" title="Explorador">
+          <svg viewBox="0 0 24 24"><path d="M17.5 0h-9L7 1.5V6H2.5L1 7.5v15.07L2.5 24h12.07L16 22.57V18h4.7l1.3-1.43V4.5L17.5 0zm0 2.12l2.38 2.38H17.5V2.12zm-3 20.38h-12v-15H7v9.07L8.5 18h6v4.5zm6-6h-12v-15H16V6h4.5v10.5z"/></svg>
+        </a>
+        <a href="/proyectos" class="activity-icon" title="Proyectos">
+          <svg viewBox="0 0 24 24"><path d="M15.25 0a8.25 8.25 0 0 0-6.18 13.72L1 22.88l1.12 1 8.05-9.12A8.251 8.251 0 1 0 15.25.01V0zm0 15a6.75 6.75 0 1 1 0-13.5 6.75 6.75 0 0 1 0 13.5z"/></svg>
+        </a>
+        <a href="/contacto" class="activity-icon" title="Contacto">
+          <svg viewBox="0 0 24 24"><path d="M21.007 8.222A3.738 3.738 0 0 0 15.045 5.2a3.737 3.737 0 0 0 1.156 6.583 2.988 2.988 0 0 1-2.668 1.67h-2.99a4.456 4.456 0 0 0-2.989 1.165V7.4a3.737 3.737 0 1 0-1.494 0v9.117a3.776 3.776 0 1 0 1.816.099 2.99 2.99 0 0 1 2.668-1.667h2.99a4.484 4.484 0 0 0 4.223-3.039 3.736 3.736 0 0 0 3.25-3.687z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Aside de ficheros y carpetas (HTML estático) -->
+    <aside class="sidebar">
+      <div class="sidebar-header">Explorador</div>
+      <div class="folder-title">▾ NebriPop</div>
+
+      <ul class="file-list">
+        <li><a href="/" class="file-item"><span class="badge html">H</span> home.html</a></li>
+        <li><a href="/quienes-somos" class="file-item"><span class="badge md">M↓</span> Quienes_Somos.js</a></li>
+        <li><a href="/proyectos" class="file-item"><span class="badge js">{}</span> Proyectos.json</a></li>
+        <li><a href="/contacto" class="file-item"><span class="badge css">⚙</span> Contacto.css</a></li>
+
+        <li class="sidebar-divider"></li>
+
+        <li class="folder-group">
+          <div class="folder-sub-title"><span>▾</span> 📁 01-Moises-Pacheco</div>
+          <ul class="nested-list">
+            <li><a href="/miembro/Moises-Pacheco/quien-soy" class="file-item indent-1"><span class="badge md">M↓</span> bio_moises.md</a></li>
+            <li><a href="/miembro/Moises-Pacheco/curriculum" class="file-item indent-1"><span class="badge html">PDF</span> cv_moises.pdf</a></li>
+            <li><a href="/miembro/Moises-Pacheco/proyectos" class="file-item indent-1"><span class="badge js">JS</span> proyectos_moises.js</a></li>
+          </ul>
+        </li>
+
+        <li class="folder-group">
+          <div class="folder-sub-title"><span>▾</span> 📁 02-Aitor-Barros</div>
+          <ul class="nested-list">
+            <li><a href="/miembro/Aitor-Barros/quien-soy" class="file-item indent-1"><span class="badge md">M↓</span> bio_aitor.md</a></li>
+            <li><a href="/miembro/Aitor-Barros/curriculum" class="file-item indent-1"><span class="badge html">PDF</span> cv_aitor.pdf</a></li>
+            <li><a href="/miembro/Aitor-Barros/proyectos" class="file-item indent-1"><span class="badge js">JS</span> proyectos_aitor.js</a></li>
+          </ul>
+        </li>
+
+        <li class="folder-group">
+          <div class="folder-sub-title"><span>▾</span> 📁 03-Hugo-Valdegrama</div>
+          <ul class="nested-list">
+            <li><a href="/miembro/Hugo-Valdegrama/quien-soy" class="file-item indent-1"><span class="badge md">M↓</span> bio_hugo.md</a></li>
+            <li><a href="/miembro/Hugo-Valdegrama/curriculum" class="file-item indent-1"><span class="badge html">PDF</span> cv_hugo.pdf</a></li>
+            <li><a href="/miembro/Hugo-Valdegrama/proyectos" class="file-item indent-1"><span class="badge js">JS</span> proyectos_hugo.js</a></li>
+          </ul>
+        </li>
+
+        <li class="folder-group">
+          <div class="folder-sub-title"><span>▾</span> 📁 04-Miguel-Bolonio</div>
+          <ul class="nested-list">
+            <li><a href="/miembro/Miguel-Bolonio/quien-soy" class="file-item indent-1"><span class="badge md">M↓</span> bio_miguel.md</a></li>
+            <li><a href="/miembro/Miguel-Bolonio/curriculum" class="file-item indent-1"><span class="badge html">PDF</span> cv_miguel.pdf</a></li>
+            <li><a href="/miembro/Miguel-Bolonio/proyectos" class="file-item indent-1"><span class="badge js">JS</span> proyectos_miguel.js</a></li>
+          </ul>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Área derecha (Pestañas + Editor + Terminal) -->
+    <div class="main-area">
+
+      <div class="tabs-bar">
+        <a href="/" class="tab"><span class="badge html">H</span><span>home.html</span></a>
+        <a href="/quienes-somos" class="tab"><span class="badge md">M↓</span><span>Quienes_Somos.js</span></a>
+        <a href="/proyectos" class="tab"><span class="badge js">{}</span><span>Proyectos.json</span></a>
+        <a href="/contacto" class="tab"><span class="badge css">⚙</span><span>Contacto.css</span></a>
+      </div>
+
+      <div class="breadcrumbs">NebriPop > Explorador</div>
+
+      <div class="editor-container">
+        <div class="line-numbers">
+          1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br>15<br>16<br>17<br>18<br>19<br>20<br>21<br>22<br>23<br>24<br>25
+        </div>
+        <main class="editor-content">
+          {{{body}}}
+        </main>
+      </div>
+
+      <div class="terminal-panel">
+        <div class="terminal-header">
+          <div class="terminal-tabs">
+            <span>PROBLEMAS</span>
+            <span>SALIDA</span>
+            <span class="terminal-tab active">TERMINAL</span>
+          </div>
+        </div>
+        <div class="terminal-body">
+          <div>VS Code Web Server — Navegación activa en <b>NebriPop</b></div>
+          <div class="terminal-prompt">
+            <span style="color: #4ec9b0;">invitado@NebriPop</span>:<span style="color: #569cd6;">~/portfolio</span>$ _
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="statusbar">
+    <div class="status-left">
+      <div class="status-item">⎇ main*</div>
+      <div class="status-item">⊗ 0 ⚠ 0</div>
+    </div>
+    <div class="status-right">
+      <div class="status-item">Lín 1, Col 1</div>
+      <div class="status-item">Espacios: 2</div>
+      <div class="status-item">UTF-8</div>
+      <div class="status-item">HTML</div>
+    </div>
+  </div>
+
+</body>
+</html>

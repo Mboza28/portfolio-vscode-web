@@ -1,0 +1,17 @@
+<div class="code-document">
+  <h1 class="md-h1">Proyectos del Equipo</h1>
+  <div class="cards-grid">
+    {{#each team.sharedProjects}}
+      <div class="vscode-card">
+        <h3>{{this.title}}</h3>
+        <p class="md-text">{{this.description}}</p>
+        <div class="tags">
+          {{#each this.stack}}<span class="tag">{{this}}</span>{{/each}}
+        </div>
+        <div class="card-links">
+          <a href="{{this.repo}}" target="_blank" class="btn-vscode">Ver Repositorio</a>
+        </div>
+      </div>
+    {{/each}}
+  </div>
+</div>

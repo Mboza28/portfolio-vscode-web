@@ -1,0 +1,27 @@
+<div class="code-document">
+  <h1 class="md-h1">{{team.name}}</h1>
+  <p class="md-subtitle">{{team.tagline}}</p>
+  <p class="md-text">{{team.description}}</p>
+
+  <h2 class="md-h2">Explorar secciones</h2>
+  <div class="card-links">
+    <a href="/quienes-somos" class="btn-vscode">Quienes Somos</a>
+    <a href="/proyectos" class="btn-vscode secondary">Proyectos</a>
+    <a href="/contacto" class="btn-vscode secondary">Contacto</a>
+  </div>
+
+  <h2 class="md-h2">Integrantes</h2>
+  <div class="cards-grid">
+    {{#each members}}
+      <div class="vscode-card">
+        <strong>📁 {{this.folderName}}</strong>
+        <p class="token-prop">{{this.name}} — {{this.role}}</p>
+        <div class="card-links">
+          <a href="/miembro/{{this.slug}}/quien-soy" class="btn-vscode">Quién soy</a>
+          <a href="/miembro/{{this.slug}}/curriculum" class="btn-vscode secondary">Currículum</a>
+          <a href="/miembro/{{this.slug}}/proyectos" class="btn-vscode secondary">Proyectos</a>
+        </div>
+      </div>
+    {{/each}}
+  </div>
+</div>
