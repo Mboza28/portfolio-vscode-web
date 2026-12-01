@@ -1,0 +1,40 @@
+<div class="code-document">
+  <h1 class="h1"># {{member.name}}</h1>
+  <p class="md-subtitle">{{member.role}}</p>
+
+  <h2 class="h2">## Sobre mí</h2>
+  <p class="md-text">Persona responsable con gran capacidad de resiliencia y superación.
+    Disfruto resolviendo problemas complejos y creando aplicaciones sólidas y escalables.
+  </p>
+
+  <h2 class="h2">## Formación</h2>
+  <div class="cards-grid">
+    <div class="vscode-card">
+      <h3><!-- Título de la formación --></h3>
+      <p class="token-prop"><!-- Centro de estudios / Fechas --></p>
+      <p class="md-text">Desarrollador Web full-stack en centro de formacion profesional Nebrija</p>
+    </div>
+  </div>
+
+  <h2 class="h2">## Experiencia</h2>
+  <div class="cards-grid">
+    {{#each member.experience}}
+      <div class="vscode-card">
+        <p class="token-prop">Desarrollo de aplicaciones en java, React y JS. Así como un uso
+          fluido de BBDD relacional con SQL y creación y consumo de APIS </p>
+        <!-- Descripción del puesto -->
+      </div>
+    {{/each}}
+  </div>
+
+  <h2 class="h2">## Habilidades</h2>
+  <div class="tags">
+    {{#each member.skills}}<span class="tag">{{this}}</span>{{/each}}
+  </div>
+
+  <h2 class="h2">## Enlaces</h2>
+  <div class="card-links">
+    <a href="{{member.cvUrl}}" class="btn-vscode">Currículum</a>
+    <a href="/miembro/{{member.slug}}/proyectos" class="btn-vscode secondary">Proyectos</a>
+  </div>
+</div>
