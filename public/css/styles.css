@@ -215,6 +215,10 @@ body {
   color: var(--text-bright);
 }
 
+.folder-group.collapsed .nested-list{
+display: none;
+}
+
 .indent-1 {
   padding-left: 36px !important;
 }
