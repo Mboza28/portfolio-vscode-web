@@ -14,8 +14,13 @@
   <div class="cards-grid">
     {{#each members}}
       <div class="vscode-card">
-        <strong>📁 {{this.folderName}}</strong>
-        <p class="token-prop">{{this.name}} — {{this.role}}</p>
+        <div class="card-header">
+          <div>
+            <strong>📁 {{this.folderName}}</strong>
+            <p class="token-prop">{{this.name}} — {{this.role}}</p>
+          </div>
+          <img class="member-photo" src="{{this.photo}}" alt="Foto de {{this.name}}">
+        </div>
         <div class="card-links">
           <a href="/miembro/{{this.slug}}/quien-soy" class="btn-vscode">Quién soy</a>
           <a href="/miembro/{{this.slug}}/curriculum" class="btn-vscode secondary">Currículum</a>

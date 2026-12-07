@@ -1,0 +1,24 @@
+[
+  {
+    "nombre": "Nebripop",
+    "fecha": "2025",
+    "tecnologías": ["HTML5", "CSS3", "JavaScript"],
+    "creadores": ["Moises Pacheco", "Aitor Barros", "Hugo Valdegrama", "Miguel Bolonio"],
+    "descripción": "Plataforma web de compraventa inspirada en Wallapop, desarrollada de forma colaborativa por el equipo. Incluye catálogo de productos, diseño responsive y una interfaz de usuario clara y funcional."
+  },
+  {
+    "nombre": "VS Code Portfolio",
+    "fecha": "2026",
+    "tecnologías": ["Node.js", "Express", "Handlebars", "CSS3", "javaScript"],
+    "creadores": ["Moises Pacheco", "Aitor Barros", "Hugo Valdegrama", "Miguel Bolonio"],
+    "descripción": "Portfolio de equipo con estética inspirada en Visual Studio Code. Presenta la información del grupo y de cada integrante, con secciones de biografía, currículum y proyectos."
+  },
+  {
+    "nombre": "API REST Express",
+    "fecha": "2025",
+    "tecnologías": ["Node.js", "Express", "MySQL"],
+    "creadores": ["Moises Pacheco"],
+    "descripción": "Servicio backend con endpoints REST para la gestión de recursos, incluyendo autenticación de usuarios y conexión a base de datos MySQL."
+  }
+  
+]

@@ -4,8 +4,13 @@
   <div class="cards-grid" style="margin-top: 20px;">
     {{#each members}}
       <div class="vscode-card">
-        <h3>{{this.name}}</h3>
-        <p class="token-str">{{this.role}}</p>
+        <div class="card-header">
+          <div>
+            <h3>{{this.name}}</h3>
+            <p class="token-str">{{this.role}}</p>
+          </div>
+          <img class="member-photo" src="{{this.photo}}" alt="Foto de {{this.name}}">
+        </div>
         <p class="md-text">{{this.bio}}</p>
         <div class="card-links">
           <a href="/miembro/{{this.slug}}/quien-soy" class="btn-vscode">Abrir carpeta</a>
