@@ -37,6 +37,64 @@ body {
   user-select: none;
 }
 
+.home {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 10px;
+}
+
+.home-page{
+  position: relative;
+  overflow: hidden;
+}
+
+.home-logo {
+  top: 0px;
+  width: 250px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  position: absolute;
+  right: 40px;
+  opacity: 0.20;
+  z-index: 0;
+  pointer-events: none;
+  
+  
+}
+
+.logo-proyectos {
+  top: 0px;
+  width: 350px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  position: absolute;
+  right: 80px;
+  opacity: 0.20;
+  z-index: 0;
+  pointer-events: none;
+  
+  
+}
+
+.logo-contactos {
+  top: 0px;
+  width: 450px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  position: absolute;
+  right: 100px;
+  opacity: 0.20;
+  z-index: 0;
+  pointer-events: none;
+  
+  
+}
+
 /* ==========================================
    Barra de título superior
    ========================================== */
@@ -128,6 +186,10 @@ body {
 /* ==========================================
    Barra lateral (Explorador y carpetas)
    ========================================== */
+
+   
+
+
 .sidebar {
   width: 250px;
   background-color: var(--bg-sidebar);
@@ -148,12 +210,21 @@ body {
   padding: 0 16px;
   display: flex;
   align-items: center;
+  gap: 8px;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.8px;
   text-transform: uppercase;
   color: var(--text-main);
 }
+
+.logo-sidebar{
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    margin-left: auto;
+
+   }
 
 .folder-title {
   padding: 4px 8px;
@@ -225,7 +296,7 @@ display: none;
 
 /* Badges de tipo de archivo */
 .badge {
-  font-size: 10px;
+  font-size: 15px;
   font-weight: bold;
   width: 20px;
   text-align: center;
@@ -248,7 +319,7 @@ display: none;
 
 /* Pestañas */
 .tabs-bar {
-  height: 35px;
+  height: 45px;
   background-color: var(--bg-sidebar);
   display: flex;
   overflow-x: auto;
@@ -264,7 +335,7 @@ display: none;
   gap: 8px;
   background-color: var(--bg-tab-inactive);
   border-right: 1px solid var(--border-color);
-  font-size: 13px;
+  font-size: 17px;
   color: var(--text-muted);
   cursor: pointer;
   min-width: 120px;
