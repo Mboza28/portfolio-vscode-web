@@ -1,13 +1,13 @@
-<div class="code-document">
+<div class="code-document team-page">
   <h1 class="md-h1"># Quiénes Somos</h1>
   <p class="md-text">{{team.description}}</p>
-  <div class="cards-grid" style="margin-top: 20px;">
+  <div class="cards-grid home-cards" style="margin-top: 20px;">
     {{#each members}}
       <div class="vscode-card">
         <div class="card-header">
           <div>
             <h3>{{this.name}}</h3>
-            <p class="token-str">{{this.role}}</p>
+            <p class="token-prop">{{this.role}}</p>
           </div>
           <img class="member-photo" src="{{this.photo}}" alt="Foto de {{this.name}}">
         </div>
