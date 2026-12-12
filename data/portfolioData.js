@@ -58,13 +58,15 @@ module.exports = {
       {
         title: "VS Code Portfolio",
         stack: ["Node.js", "Express", "Handlebars", "MySQL"],
-        description: "Descripción del primer proyecto desarrollado por los 4 integrantes.",
+        description: "Portfolio de equipo desarrollado con HTML5, CSS y Handelbars.",
         repo: "https://github.com/nebridevs/proyecto-1"
       },
       {
         title: "NebriPop",
         stack: ["HTML5", "CSS3", "JavaScript"],
-        description: "Descripción del segundo proyecto colaborativo del equipo.",
+        description: "Aplicación de compra / venta de artículos de segunda mano. Proyecto completo con Back y front, " +
+        "donde hemos creado una base de datos con Sequalized, la cual está integrada con con el backend a través de Node y "+
+        "conectada al front, el cual está creado con React.",
         repo: "https://github.com/nebridevs/proyecto-2"
       }
     ]
@@ -75,29 +77,11 @@ module.exports = {
       slug: "Moises-Pacheco",
       folderName: "01-Moises-Pacheco",
       name: "Moises Pacheco",
-      role: "Full-Stack Developer",
-      bio: "Descripción personal, formación y objetivos profesionales de Moises.",
-      photo: "/imgs/Moises.jpg",
-      cvUrl: "/docs/cv-1.pdf",
-      about: sharedAbout,
-      education: sharedEducation,
-      experience: [
-        { period: "2024 - Actualidad", position: "Desarrollador Web", description: sharedExperienceDescription }
-      ],
-      skills: ["Node.js", "Express", "MySQL", "Git"],
-      projects: [
-        { name: "API REST Express", stack: ["Node", "MySQL"], description: "Servicio backend con autenticación." }
-      ]
-    },
-    {
-      slug: "Miguel-Bolonio",
-      folderName: "04-Miguel-Bolonio",
-      name: "Miguel Bolonio",
       role: "DevOps & Database",
       headline: "Desarrollador Web Junior en formación",
       bio: "Descripción personal, formación y objetivos profesionales de Miguel.",
-      photo: "/imgs/Bolonio.jpg",
-      cvUrl: "/docs/cv-4.pdf",
+      photo: "/imgs/Moises.jpg",
+      cvUrl: "/docs/cv-moises.pdf",
       intro:
         "Soy Miguel, desarrollador web junior con ganas de aprender y de contribuir en proyectos reales. " +
         "Me interesa construir interfaces claras, accesibles y bien estructuradas, y estoy acostumbrado " +
@@ -117,13 +101,47 @@ module.exports = {
         { period: "2024 - Actualidad", position: "Administrador de Sistemas y BD" }
       ],
       skills: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub", "Node.js (básico)", "React (en curso)", "Figma (básico)"],
-      learning: [
-        { label: "Maquetación responsive con Flexbox y Grid", done: true },
-        { label: "Manipulación del DOM y peticiones con fetch", done: true },
-        { label: "Flujo de trabajo con ramas y pull requests", done: true },
-        { label: "TypeScript", done: false },
-        { label: "Pruebas automatizadas con Jest", done: false }
+      projects: [
+        {
+          name: "Landing page responsive",
+          description: "Página de presentación maquetada desde cero, con menú adaptable y buenas prácticas de accesibilidad.",
+          stack: ["HTML5", "CSS3"]
+        },
+        {
+          name: "Lista de tareas",
+          description: "Aplicación sencilla para practicar eventos, DOM y persistencia en el navegador.",
+          stack: ["JavaScript", "localStorage"]
+        }
+      ]
+    },
+    {
+      slug: "Miguel-Bolonio",
+      folderName: "04-Miguel-Bolonio",
+      name: "Miguel Bolonio",
+      role: "DevOps & Database",
+      headline: "Desarrollador Web Junior en formación",
+      bio: "Descripción personal, formación y objetivos profesionales de Miguel.",
+      photo: "/imgs/Bolonio.jpg",
+      cvUrl: "/docs/cv-bolonio.pdf",
+      intro:
+        "Soy Miguel, desarrollador web junior con ganas de aprender y de contribuir en proyectos reales. " +
+        "Me interesa construir interfaces claras, accesibles y bien estructuradas, y estoy acostumbrado " +
+        "a trabajar en equipo con Git y revisiones de código.",
+      about: [
+        "Empecé con HTML y CSS y poco a poco me he ido metiendo en JavaScript y el lado del servidor. " +
+        "Ahora mismo estoy en esa etapa de \"sé lo suficiente para empezar y quiero saber por qué funciona\": " +
+        "prefiero entender el código que escribo antes que copiar soluciones."
       ],
+      education: [
+        {
+          title: "Desarrollo web (DAW)",
+          description: "Aprendizaje continuo con documentación, tutoriales y pequeños proyectos propios."
+        }
+      ],
+      experience: [
+        { period: "2024 - Actualidad", position: "Administrador de Sistemas y BD" }
+      ],
+      skills: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub", "Node.js (básico)", "React (en curso)", "Figma (básico)"],
       projects: [
         {
           name: "Landing page responsive",
@@ -165,13 +183,6 @@ module.exports = {
         { period: "2024 - Actualidad", position: "Administrador de Sistemas y BD" }
       ],
       skills: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub", "Node.js (básico)", "React (en curso)", "Figma (básico)"],
-      learning: [
-        { label: "Maquetación responsive con Flexbox y Grid", done: true },
-        { label: "Manipulación del DOM y peticiones con fetch", done: true },
-        { label: "Flujo de trabajo con ramas y pull requests", done: true },
-        { label: "TypeScript", done: false },
-        { label: "Pruebas automatizadas con Jest", done: false }
-      ],
       projects: [
         {
           name: "Pictograma",
@@ -197,37 +208,33 @@ module.exports = {
       slug: "Hugo-Valdegrama",
       folderName: "03-Hugo-Valdegrama",
       name: "Hugo Valdegrama",
-      role: "DevOps & Database",
+      role: "Full-stack",
       headline: "Desarrollador Web Junior en formación",
-      bio: "Descripción personal, formación y objetivos profesionales de Miguel.",
+      bio: "Descripción personal, formación y objetivos profesionales de Hugo.",
       photo: "/imgs/Hugo.jpg",
-      cvUrl: "/docs/cv-aitor.pdf",
+      cvUrl: "/docs/cv-hugo.pdf",
       intro:
-        "Soy Miguel, desarrollador web junior con ganas de aprender y de contribuir en proyectos reales. " +
-        "Me interesa construir interfaces claras, accesibles y bien estructuradas, y estoy acostumbrado " +
-        "a trabajar en equipo con Git y revisiones de código.",
+        "Desarrollador de Aplicaciones Web Full-Stack con conocimientos para realizar" +
+        "todo el ciclo de vida del software (React), con predilección por el Backend (Java," +
+        "Java Script, Node.js), pero con conocimientos sólidos para el diseño web (HTML5," +
+        "CSS3)."
+,
       about: [
-        "Empecé con HTML y CSS y poco a poco me he ido metiendo en JavaScript y el lado del servidor. " +
-        "Ahora mismo estoy en esa etapa de \"sé lo suficiente para empezar y quiero saber por qué funciona\": " +
-        "prefiero entender el código que escribo antes que copiar soluciones."
+        "Entré en este mundo para dar un cambio a mi vida y cuando me quise dar cuenta estaba dentro de una vorágine de bucles" +
+        "y funciones que la cual me encanta a la vez que me desespera. Pero este nueve camino creo que es el indicado para mí," +
+        "después de mucho sufrir ya no imagino una vida sin código."
       ],
       education: [
         {
-          title: "Desarrollo web (DAW)",
+          title: "Desarrollo de aplicaciones web (DAW)",
           description: "Aprendizaje continuo con documentación, tutoriales y pequeños proyectos propios."
         }
       ],
       experience: [
-        { period: "2024 - Actualidad", position: "Administrador de Sistemas y BD" }
+        { period: "2025 - Actualidad", position: "Estudiante y contrato de prácticas con Deloitte" }
       ],
       skills: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub", "Node.js (básico)", "React (en curso)", "Figma (básico)"],
-      learning: [
-        { label: "Maquetación responsive con Flexbox y Grid", done: true },
-        { label: "Manipulación del DOM y peticiones con fetch", done: true },
-        { label: "Flujo de trabajo con ramas y pull requests", done: true },
-        { label: "TypeScript", done: false },
-        { label: "Pruebas automatizadas con Jest", done: false }
-      ],
+      
       projects: [
         {
           name: "Pictograma",
