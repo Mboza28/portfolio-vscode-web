@@ -1,37 +1,36 @@
 <div class="code-document home-page">
+
+  <header class="home-hero">
     <img src="/imgs/logo.png" alt="Logo NebriPop" class="home-logo">
-  <div class="home">
-    <div>
-      <h1 class="md-h1">{{team.name}}</h1>
-      <p class="md-subtitle">{{team.tagline}}</p>
-      <p class="md-text">{{team.description}}</p>
-    </div>
-  </div>
+    <h1 class="md-h1">{{team.name}}</h1>
+    <p class="md-subtitle">{{team.tagline}}</p>
+  </header>
 
-  <h2 class="md-h2">Explorar secciones</h2>
-  <div class="card-links">
-    <a href="/quienes-somos" class="btn-vscode">Quienes Somos</a>
-    <a href="/proyectos" class="btn-vscode secondary">Proyectos</a>
-    <a href="/contacto" class="btn-vscode secondary">Contacto</a>
-  </div>
+  <section class="home-team">
+    <h2 class="md-h2 home-section-title">Integrantes</h2>
 
-  <h2 class="md-h2">Integrantes</h2>
-  <div class="cards-grid">
-    {{#each members}}
-      <div class="vscode-card">
-        <div class="card-header">
-          <div>
-            <strong>📁 {{this.folderName}}</strong>
-            <p class="token-prop">{{this.name}} — {{this.role}}</p>
-          </div>
-          <img class="member-photo" src="{{this.photo}}" alt="Foto de {{this.name}}">
-        </div>
-        <div class="card-links">
-          <a href="/miembro/{{this.slug}}/quien-soy" class="btn-vscode">Quién soy</a>
-          <a href="/miembro/{{this.slug}}/curriculum" class="btn-vscode secondary">Currículum</a>
-          <a href="/miembro/{{this.slug}}/proyectos" class="btn-vscode secondary">Proyectos</a>
-        </div>
+    <div class="contenedor-tarjetas">
+      <div class="cards-grid home-cards">
+        {{#each members}}
+          <article class="vscode-card member-card">
+            <div class="member-card-header">
+              <img class="member-photo member-card-photo" src="{{this.photo}}" alt="Foto de {{this.name}}">
+              <div class="member-card-info">
+                <span class="member-card-folder">📁 {{this.folderName}}</span>
+                <h3 class="member-card-name">{{this.name}}</h3>
+                <p class="token-prop member-card-role">{{this.role}}</p>
+              </div>
+            </div>
+
+            <div class="card-links member-card-links">
+              <a href="/miembro/{{this.slug}}/quien-soy" class="btn-vscode">Quién soy</a>
+              <a href="/miembro/{{this.slug}}/curriculum" class="btn-vscode secondary">Currículum</a>
+              <a href="/miembro/{{this.slug}}/proyectos" class="btn-vscode secondary">Proyectos</a>
+            </div>
+          </article>
+        {{/each}}
       </div>
-    {{/each}}
-  </div>
+    </div>
+  </section>
+
 </div>
