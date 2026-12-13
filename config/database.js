@@ -56,5 +56,5 @@ const creacionTablasBaseDeDatos = async () => {
     }
 } 
 
-creacionTablasBaseDeDatos()
+creacionTablasBaseDeDatos();
 
