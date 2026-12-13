@@ -76,42 +76,47 @@ module.exports = {
     {
       slug: "Moises-Pacheco",
       folderName: "01-Moises-Pacheco",
-      name: "Moises Pacheco",
+      name: "Moisés Pacheco",
       role: "DevOps & Database",
-      headline: "Desarrollador Web Junior en formación",
+      headline: "· Desarrollador de Software ·",
       bio: "Descripción personal, formación y objetivos profesionales de Miguel.",
       photo: "/imgs/Moises.jpg",
       cvUrl: "/docs/cv-moises.pdf",
       intro:
-        "Soy Miguel, desarrollador web junior con ganas de aprender y de contribuir en proyectos reales. " +
-        "Me interesa construir interfaces claras, accesibles y bien estructuradas, y estoy acostumbrado " +
-        "a trabajar en equipo con Git y revisiones de código.",
+        "¡Hola! Soy Moisés desarollador de software con un fuerte interés en la programación gráfica 3D. " +
+        "Orientado en la optimización para desarollar software de alto rendimiento.",
       about: [
-        "Empecé con HTML y CSS y poco a poco me he ido metiendo en JavaScript y el lado del servidor. " +
-        "Ahora mismo estoy en esa etapa de \"sé lo suficiente para empezar y quiero saber por qué funciona\": " +
-        "prefiero entender el código que escribo antes que copiar soluciones."
+        "Actualmente profundizando en C, C++ y hardware para desarrollar software de alto rendimiento. " +
+        "Gracias al 3D he aprendido a pensar en el flujo completo de un proyecto, y optimizar el consumo de memoria."
       ],
       education: [
         {
           title: "Desarrollo web (DAW)",
-          description: "Aprendizaje continuo con documentación, tutoriales y pequeños proyectos propios."
+          description: "Instituo Nebrija de Formación Profesional | Madrid | Septiembre 2025 - Junio 2027"
         }
-      ],
-      experience: [
-        { period: "2024 - Actualidad", position: "Administrador de Sistemas y BD" }
-      ],
-      skills: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub", "Node.js (básico)", "React (en curso)", "Figma (básico)"],
+    ],
+      skills: ["HTML5", "CSS3", "JavaScript", "Typescript", "GitHub", "Node.js", "React", "Affinity", "C++", "C", "Three.js", "OpenGl", "GLSL", "Blender"],
       projects: [
         {
-          name: "Landing page responsive",
-          description: "Página de presentación maquetada desde cero, con menú adaptable y buenas prácticas de accesibilidad.",
-          stack: ["HTML5", "CSS3"]
+          name: "Previsualizador de autos 3D",
+          description: "Aplicación web pensada para que las empresas puedan previsualizar y modificar modelos de autos en 3D.",
+          stack: ["HTML5", "CSS3", "Typescript", "JSON", "Threejs", "GLSL", "Blender"]
         },
         {
-          name: "Lista de tareas",
-          description: "Aplicación sencilla para practicar eventos, DOM y persistencia en el navegador.",
-          stack: ["JavaScript", "localStorage"]
-        }
+          name: "Sistema solar",
+          description: "Aplicación 3D que muestra los planetas del sistema solar orbitando en tiempo real, cada uno con su nombre y color.",
+          stack: ["Three.js", "Typescript", "HTML5", "CSS3"]
+        },
+         {
+          name: "Casa embrujada",
+          description: "Entorno 3D construido únicamente con las geometrías de Three.js. Trabajé el posicionamiento de las geometrías, el uso de shaders y colores.",
+          stack: ["Three.js", "Typescript", "HTML5", "CSS3"]
+         }, 
+         {
+          name: "Never Stop",
+          description: "Minijuego inspirado en el 'Laberinto del exorcista'.",
+          stack: ["Typescript", "HTML5", "CSS3"]
+         }
       ]
     },
     {
@@ -287,7 +292,7 @@ module.exports = {
       folderName: "03-Hugo-Valdegrama",
       name: "Hugo Valdegrama",
       role: "Full-stack",
-      headline: "Desarrollador Web Junior en formación",
+      headline: "Desarrollador Web Junior en formación / Cuidador de animales exóticos / Auxiliar técnico veterinario",
       bio: "Descripción personal, formación y objetivos profesionales de Hugo.",
       photo: "/imgs/Hugo.jpg",
       cvUrl: "/docs/cv-hugo.pdf",
@@ -298,8 +303,8 @@ module.exports = {
         "CSS3)."
 ,
       about: [
-        "Entré en este mundo para dar un cambio a mi vida y cuando me quise dar cuenta estaba dentro de una vorágine de bucles" +
-        "y funciones que la cual me encanta a la vez que me desespera. Pero este nueve camino creo que es el indicado para mí," +
+        "Entré en este mundo para dar un cambio a mi vida y cuando me quise dar cuenta estaba dentro de una vorágine de bucles " +
+        "y funciones que la cual me encanta a la vez que me desespera. Pero este nuevo camino creo que es el indicado para mí, " +
         "después de mucho sufrir ya no imagino una vida sin código."
       ],
       education: [
