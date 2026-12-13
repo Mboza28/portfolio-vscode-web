@@ -100,22 +100,26 @@ module.exports = {
         {
           name: "Previsualizador de autos 3D",
           description: "Aplicación web pensada para que las empresas puedan previsualizar y modificar modelos de autos en 3D.",
-          stack: ["HTML5", "CSS3", "Typescript", "JSON", "Threejs", "GLSL", "Blender"]
+          stack: ["HTML5", "CSS3", "Typescript", "JSON", "Threejs", "GLSL", "Blender"],
+          repo: "https://github.com/moises-pacheco/previsualizador-de-autos-3D"
         },
         {
           name: "Sistema solar",
           description: "Aplicación 3D que muestra los planetas del sistema solar orbitando en tiempo real, cada uno con su nombre y color.",
-          stack: ["Three.js", "Typescript", "HTML5", "CSS3"]
+          stack: ["Three.js", "Typescript", "HTML5", "CSS3"],
+          repo: "https://github.com/moises-pacheco/sistema-solar"
         },
          {
           name: "Casa embrujada",
           description: "Entorno 3D construido únicamente con las geometrías de Three.js. Trabajé el posicionamiento de las geometrías, el uso de shaders y colores.",
-          stack: ["Three.js", "Typescript", "HTML5", "CSS3"]
+          stack: ["Three.js", "Typescript", "HTML5", "CSS3"],
+          repo: "https://github.com/moises-pacheco/casa-embrujada"
          }, 
          {
           name: "Never Stop",
           description: "Minijuego inspirado en el 'Laberinto del exorcista'.",
-          stack: ["Typescript", "HTML5", "CSS3"]
+          stack: ["Typescript", "HTML5", "CSS3"],
+          repo: "https://github.com/moises-pacheco/Never-Stop"
          }
       ]
     },
