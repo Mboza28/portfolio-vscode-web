@@ -49,7 +49,7 @@ module.exports = {
   },
 
   team: {
-    name: "NebriDevs",
+    name: "M2AH",
     tagline: "Equipo de Desarrollo Web Full-Stack",
     description: "Somos 4 desarrolladores creando aplicaciones web modernas y escalables.",
     email: "equipo@nebridev.dev",
@@ -59,15 +59,15 @@ module.exports = {
         title: "VS Code Portfolio",
         stack: ["Node.js", "Express", "Handlebars", "MySQL"],
         description: "Portfolio de equipo desarrollado con HTML5, CSS y Handelbars.",
-        repo: "https://github.com/nebridevs/proyecto-1"
+        repo: "https://github.com/Mboza28/portfolio-vscode-web"
       },
       {
         title: "NebriPop",
-        stack: ["HTML5", "CSS3", "JavaScript"],
+        stack: ["Node.js", "Express", "MySQL", "Sequelize", "React"],
         description: "Aplicación de compra / venta de artículos de segunda mano. Proyecto completo con Back y front, " +
         "donde hemos creado una base de datos con Sequalized, la cual está integrada con con el backend a través de Node y "+
         "conectada al front, el cual está creado con React.",
-        repo: "https://github.com/nebridevs/proyecto-2"
+        repo: "https://github.com/Mboza28/nebripop"
       }
     ]
   },
@@ -118,42 +118,99 @@ module.exports = {
       slug: "Miguel-Bolonio",
       folderName: "04-Miguel-Bolonio",
       name: "Miguel Bolonio",
-      role: "DevOps & Database",
+      role: "DevOps, Backend Developer, Data Analyst",
       headline: "Desarrollador Web Junior en formación",
       bio: "Descripción personal, formación y objetivos profesionales de Miguel.",
       photo: "/imgs/Bolonio.jpg",
       cvUrl: "/docs/cv-bolonio.pdf",
       intro:
-        "Soy Miguel, desarrollador web junior con ganas de aprender y de contribuir en proyectos reales. " +
-        "Me interesa construir interfaces claras, accesibles y bien estructuradas, y estoy acostumbrado " +
-        "a trabajar en equipo con Git y revisiones de código.",
+        "Soy Miguel, desarrollador de aplicaciones web junior con ganas de aprender y de contribuir en proyectos reales. " +
+        "Con vocación hacia el desarrollo backend, bases de datos y arquitectura. Atesoro más de cinco años de experiencia " +
+        "previa en el sector electrónico y estoy acostumbrado a trabajar con control de versiones en Git, estructurar " +
+        "aplicaciones de forma modular y colaborar en equipo.",
       about: [
-        "Empecé con HTML y CSS y poco a poco me he ido metiendo en JavaScript y el lado del servidor. " +
-        "Ahora mismo estoy en esa etapa de \"sé lo suficiente para empezar y quiero saber por qué funciona\": " +
-        "prefiero entender el código que escribo antes que copiar soluciones."
+        "Me oriento especialmente hacia el desarrollo backend, las bases de datos, el manejo de los mismos mediante las " + 
+        "consultas y el análisis, aunque también me desenvuelvo en frontend y cuento con base en React y Vue. " + 
+        "Me gusta entender cómo funciona cada pieza desde los fundamentos antes de dar un problema por resuelto, " + 
+        "aplicando un enfoque metódico de diagnóstico y depuración heredado de mi etapa en electrónica."
       ],
       education: [
         {
-          title: "Desarrollo web (DAW)",
-          description: "Aprendizaje continuo con documentación, tutoriales y pequeños proyectos propios."
+          title: "Grado Superior en Desarrollo de Aplicaciones Web (DAW)",
+          description: "Desarrollo de aplicaciones web full-stack, arquitectura backend, acceso a datos, APIs y " + 
+          "frameworks frontend modernos, complementado con proyectos propios y práctica continua."
+        },
+        {
+          title: "Técnico Superior en Electrónica",
+          description: "Cuento con más de 5 años de trayectoria en el sector. " + 
+          "Diagnóstico y reparación de hardware y equipos electrónicos, soporte técnico especializado, gestión operativa " + 
+          "y resolución sistemática de incidencias bajo presión."
         }
       ],
       experience: [
-        { period: "2024 - Actualidad", position: "Administrador de Sistemas y BD" }
+        { 
+          period: "2022 - 2025", 
+          description: "Soporte técnico avanzado (Nivel 3) ofreciendo asistencia a red de distribuidores, talleres y usuarios" + 
+            " finales, resolviendo incidencias complejas de equipos de radiofrecuencia. Gestión integral de logística y control" + 
+            " de bases de datos de stock a través de software Factusol. Desarrollo, diagnóstico, reparación electrónica " + 
+            "y ensamblaje de módulos integrados.", 
+          company:"Adartia Servicios SL", 
+          position: "Técnico de Operaciones y Soporte Especializado" 
+        },
+        { 
+          period: "2021 - 2022", 
+          description: "Reparación a nivel de componentes (soldadura SMD), supervisión y control de calidad de equipos de " + 
+          "telecomunicaciones críticos de cuerpos de seguridad del Estado. Montaje y puesta en marcha de equipos bajo altos " + 
+          "estándares industriales.", 
+          company:"Airbus", 
+          position: "Técnico Industrial en Electrónica"
+        },
+        { 
+          period: "2018 - 2020", 
+          description: "Reparación, puesta a punto y montaje de equipos de radiofrecuencia, telecomunicaciones y telefonía IP (Cisco, Ericsson, Aastra)", 
+          company:"Denelec (Cliente Telefónica)", 
+          position: "Técnico Industrial en Electrónica"
+        },
+        { 
+          period: "2018 - 2018", 
+          description: "Instalación, reparación (niveles 2 y 3) y testeo de control de calidad final en equipos móviles.", 
+          company:"Zelenza", 
+          position: "Técnico Industrial en Electrónica"
+        }
       ],
-      skills: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub", "Node.js (básico)", "React (en curso)", "Figma (básico)"],
+      skills: ["Node.js","Express","Spring Boot","Java","Fastify","React","Vue","JavaScript","BootStrap","Git","Docker","HTML5", "CSS3"],
       projects: [
         {
-          name: "Landing page responsive",
-          description: "Página de presentación maquetada desde cero, con menú adaptable y buenas prácticas de accesibilidad.",
-          stack: ["HTML5", "CSS3"]
+          name: "Turrotel",
+          description: " Desarrollo full-stack de una aplicación para la reserva de habitaciones de hotel. " + 
+          "Implementación de lógica de backend para la búsqueda de disponibilidad, agrupación de habitaciones " + 
+          "y persistencia en bases de datos relacionales.",
+          stack: ["Java","Spring Boot","JPA","MySQL","JavaScript"],
+          repo: "https://github.com/Mboza28/Proyecto-reservas-hotel"
         },
         {
-          name: "Lista de tareas",
-          description: "Aplicación sencilla para practicar eventos, DOM y persistencia en el navegador.",
-          stack: ["JavaScript", "localStorage"]
-        }
-      ]
+          name: "Gestor de Tareas (To-Do List)",
+          description: "Plataforma de gestión con arquitectura cliente-servidor. Implementación de creación de tareas, " + 
+          "asignación de fechas límite y manipulación avanzada del DOM en el lado del cliente.",
+          stack: ["JavaScript","Spring Boot","MySQL"],
+          repo: "https://github.com/Mboza28/bolo-do-app"
+        },
+        {
+          name: "Trivial Web Game",
+          description: "Desarrollo de una aplicación web responsiva que consume datos de forma asíncrona desde una API " + 
+          "externa para el renderizado dinámico de información.",
+          stack: ["JavaScript","API REST"],
+          repo: ""
+        },
+        {
+          name: "Universo Naruto",
+          description: "Creación de un juego de preguntas interactivo con peticiones asíncronas a una API externa, " + 
+          "renderizado aleatorio de opciones de respuesta y gestión de temporizadores.",
+          stack: ["HTML","CSS","JavaScript","API REST"],
+          repo: "https://github.com/Mboza28/Proyecto-web-naruto"
+        },
+      ],
+      links: [{label: "Perfil de LinkedIn", url: "https://www.linkedin.com/in/miguelbolonio/"}]
     },
     {
       slug: "Aitor-Barros",
