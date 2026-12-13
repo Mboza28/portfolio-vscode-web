@@ -200,7 +200,7 @@ module.exports = {
           description: "Desarrollo de una aplicación web responsiva que consume datos de forma asíncrona desde una API " + 
           "externa para el renderizado dinámico de información.",
           stack: ["JavaScript","API REST"],
-          repo: ""
+          repo: "https://github.com/Gondogan/Trivial_Halloween"
         },
         {
           name: "Universo Naruto",
@@ -216,30 +216,43 @@ module.exports = {
       slug: "Aitor-Barros",
       folderName: "02-Aitor-Barros",
       name: "Aitor Barros",
-      role: "DevOps & Database",
-      headline: "Desarrollador Web Junior en formación",
-      bio: "Descripción personal, formación y objetivos profesionales de Miguel.",
+      role: "Diseñador & Desarrollador Frontend",
+      headline: "Desarrollador Web Junior en formación || Técnico en animaciones 3D, juegos y entornos interactivos || Docente",
+      bio: "Tengo muchos caminos, por eso de vez en cuando me desvio. No tengo una sola cosa que me guste. Se de todo y a la vez de nada",
       photo: "/imgs/Aitor.jpg",
       cvUrl: "/docs/cv-aitor.pdf",
       intro:
-        "Soy Miguel, desarrollador web junior con ganas de aprender y de contribuir en proyectos reales. " +
-        "Me interesa construir interfaces claras, accesibles y bien estructuradas, y estoy acostumbrado " +
-        "a trabajar en equipo con Git y revisiones de código.",
+        "Hola! Soy Aitor Barros. Soy un muchacho curioso que le encanta explorar nuevos campos. Por eso tengo muchos titulos de muchas cosas. No importa donde uno se pueda llegar a encontrar, lo importante es que, estes donde estes trabjando o estudiando, lo hagas lo mejor que puedas, le pongas ilusion, y llegues a dejar algo de huella en este mundo (Lo se, muy bonito todo, ¿no?).",
       about: [
-        "Empecé con HTML y CSS y poco a poco me he ido metiendo en JavaScript y el lado del servidor. " +
-        "Ahora mismo estoy en esa etapa de \"sé lo suficiente para empezar y quiero saber por qué funciona\": " +
-        "prefiero entender el código que escribo antes que copiar soluciones."
+        " Empece diseñando entornos creativos, y ahora estoy aprendiendo varios lenguajes y frameworks." +
+        "Junto a la comunicacion pedagogica, me gustaria experimentar con proyectos donde poder aplicar todo lo aprendido. " +
+        "Tengo mucho interes en Python, Inteligencia Artificial y el Lenguaje de Procesamiento Natural." +
+        "Le he ido cogiendo el gusto al codigo porque es como un puzzle con distintos puntos de vista, puedes abordarlo de muchas formas."
+
       ],
       education: [
         {
-          title: "Desarrollo web (DAW)",
+          title: "Desarrollo de Aplicaciones Web (DAW)",
+          period: "2025 - actual",
           description: "Aprendizaje continuo con documentación, tutoriales y pequeños proyectos propios."
+        },
+        {
+          title: "HND Creative Media production & TS en Animaciones 3D, juegos y entornos interactivos",
+          period: "2019 - 2021",
+          description: "Desarrollo de contenido animado y gráfico mediante herramientas de dibujo conceptual, modelado, animado, texturizado y prototipado."
         }
       ],
       experience: [
-        { period: "2024 - Actualidad", position: "Administrador de Sistemas y BD" }
+        { period: "Marzo 2026 - Actualidad", position: "Docente" },
+        { period: "Enero 2025 - Febrero 2026", position: "Docente de talleres tecnológicos" },
+        { period: "Junio 2025 - Julio 2025", position: "Coordinador de ocio y tiempo libre" },
+        { period: "Junio 2024 - Julio 2024", position: "Coordinador de ocio y tiempo libre" },
+        { period: "Diciembre 2021 - Mayo 2023", position: "Educador Ambiental" },
+        { period: "Abril 2021 - Noviembre 2021", position: "Editor de video y Modelador 3D" },
+        
+
       ],
-      skills: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub", "Node.js (básico)", "React (en curso)", "Figma (básico)"],
+      skills: ["HTML5", "CSS3", "JavaScript", "Git (básico)", "GitHub(básico)", "Node.js (básico)", "React (básico)", "Figma (básico)", "Python(básico", "Photoshop(experto)", "Premiere Pro(avanzado)", "After Effects(avanzado)", "Microsoft Office (experto)", "Blender(intermedio)", "ZBrush(avanzado)", "3DSMax(avanzado)"],
       projects: [
         {
           name: "Pictograma",
@@ -247,7 +260,7 @@ module.exports = {
           "como base de datos para cargar dinámicamente retos, pistas y respuestas." +
           "Incluye diseño responsive, validación de respuestas en tiempo real mediante" +
           "manejo de eventos y sistema de puntuación basado en temporizador.",
-          stack: ["HTML5", "CSS3"]
+          stack: ["HTML5", "CSS3", "JavaScript"]
         },
         {
           name: "Juego RPG",
@@ -256,7 +269,15 @@ module.exports = {
             "encapsulamiento, herencia y polimorfismo. Gestiona estados de personajes, cálculo de daño " +
             "y turnos entre jugador y enemigos, con control de flujo mediante bucles y estructuras de " +
             "datos para administrar el inventario y las habilidades.",
-          stack: ["Java"]
+          stack: ["JavaScript", "React"]
+        },
+         {
+          name: "MIL",
+          description:
+            "Edicion y postproduccion de video corporativo: " +
+            "el video introduce al publico el nuevo proyecto del Ayuntamiento de Madrid " +
+            "sobre el nuevo centro de Inteligencia Artificial ",
+          stack: ["Cinema 4D", "Adobe Premiere Pro", "Adobe After Effects"]
         }
       ]
     }
@@ -290,7 +311,7 @@ module.exports = {
       experience: [
         { period: "2025 - Actualidad", position: "Estudiante y contrato de prácticas con Deloitte" }
       ],
-      skills: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub", "Node.js (básico)", "React (en curso)", "Figma (básico)"],
+      skills: ["HTML5", "CSS3", "JavaScript", "Git (básico)", "GitHub(básico)", "Node.js (básico)", "React (básico)", "Figma (básico)", "Python(básico", "Photoshop(experto)", "Premiere Pro(avanzado)", "After Effects(avanzado)", "Microsoft Office (experto)", "Blender(intermedio)", "ZBrush(avanzado)", "3DSMax(avanzado)"],
       
       projects: [
         {
