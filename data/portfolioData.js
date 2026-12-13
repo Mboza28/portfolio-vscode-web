@@ -339,7 +339,8 @@ module.exports = {
           "como base de datos para cargar dinámicamente retos, pistas y respuestas." +
           "Incluye diseño responsive, validación de respuestas en tiempo real mediante" +
           "manejo de eventos y sistema de puntuación basado en temporizador.",
-          stack: ["HTML5", "CSS3"]
+          stack: ["HTML5", "CSS3"],
+          repo: "https://github.com/Thorivio/PictogramaHalloween"
         },
         {
           name: "Juego RPG",
