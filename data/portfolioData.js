@@ -200,7 +200,7 @@ module.exports = {
           description: "Desarrollo de una aplicación web responsiva que consume datos de forma asíncrona desde una API " + 
           "externa para el renderizado dinámico de información.",
           stack: ["JavaScript","API REST"],
-          repo: ""
+          repo: "https://github.com/Gondogan/Trivial_Halloween"
         },
         {
           name: "Universo Naruto",
