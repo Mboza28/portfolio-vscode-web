@@ -307,8 +307,8 @@ module.exports = {
         "CSS3)."
 ,
       about: [
-        "Entré en este mundo para dar un cambio a mi vida y cuando me quise dar cuenta estaba dentro de una vorágine de bucles" +
-        "y funciones que la cual me encanta a la vez que me desespera. Pero este nueve camino creo que es el indicado para mí," +
+        "Entré en este mundo para dar un cambio a mi vida y cuando me quise dar cuenta estaba dentro de una vorágine de bucles " +
+        "y funciones que la cual me encanta a la vez que me desespera. Pero este nuevo camino creo que es el indicado para mí, " +
         "después de mucho sufrir ya no imagino una vida sin código."
       ],
       education: [
