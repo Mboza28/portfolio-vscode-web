@@ -260,7 +260,8 @@ module.exports = {
           "como base de datos para cargar dinámicamente retos, pistas y respuestas." +
           "Incluye diseño responsive, validación de respuestas en tiempo real mediante" +
           "manejo de eventos y sistema de puntuación basado en temporizador.",
-          stack: ["HTML5", "CSS3", "JavaScript"]
+          stack: ["HTML5", "CSS3", "JavaScript"],
+          repo: "https://github.com/Thorivio/PictogramaHalloween"
         },
         {
           name: "Juego RPG",
@@ -278,8 +279,16 @@ module.exports = {
             "el video introduce al publico el nuevo proyecto del Ayuntamiento de Madrid " +
             "sobre el nuevo centro de Inteligencia Artificial ",
           stack: ["Cinema 4D", "Adobe Premiere Pro", "Adobe After Effects"]
+        },
+        {
+          name: "NebriPop",
+          description:
+            "Desarrollo de un aplicacion de compraventa semejante a Wallapop",
+          stack: ["React", "Node.js"],
+          repo: "https://github.com/Mboza28/nebripop.git"
         }
-      ]
+      ],
+      links: [{label: "Perfil de LinkedIn", url: "https://www.linkedin.com/in/aitor-barros-arcos-a8b0a9150/"}]
     }
     ,
     {
