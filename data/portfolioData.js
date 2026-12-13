@@ -296,7 +296,7 @@ module.exports = {
       folderName: "03-Hugo-Valdegrama",
       name: "Hugo Valdegrama",
       role: "Full-stack",
-      headline: "Desarrollador Web Junior en formación",
+      headline: "Desarrollador Web Junior en formación / Cuidador de animales exóticos / Auxiliar técnico veterinario",
       bio: "Descripción personal, formación y objetivos profesionales de Hugo.",
       photo: "/imgs/Hugo.jpg",
       cvUrl: "/docs/cv-hugo.pdf",
