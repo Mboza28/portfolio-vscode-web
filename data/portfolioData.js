@@ -278,7 +278,8 @@ module.exports = {
             "Edicion y postproduccion de video corporativo: " +
             "el video introduce al publico el nuevo proyecto del Ayuntamiento de Madrid " +
             "sobre el nuevo centro de Inteligencia Artificial ",
-          stack: ["Cinema 4D", "Adobe Premiere Pro", "Adobe After Effects"]
+          stack: ["Cinema 4D", "Adobe Premiere Pro", "Adobe After Effects"],
+          repo: "https://www.youtube.com/watch?v=3Xfjqg9rMGg"
         },
         {
           name: "NebriPop",
